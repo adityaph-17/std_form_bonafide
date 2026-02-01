@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonafide Certificate Generator</title>
+    <link rel="stylesheet" href="css/bonafide.css">
+</head>
+<body>
+    <div class="container">
+        <h1>WELCOME TO BONAFIDE GENERATION</h1>
+        <form action="bonafide.php" method="post">
+            <table>
+                <tr>
+                    <td><label for="enrollment">Enter Enrollment Number:</label></td>
+                    <td><input type="number" id="enrollment" name="enrollment" placeholder="Enter Enrollment" required autocomplete="off" min="1"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" name="genboanf" value="GENERATE BONAFIDE">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>

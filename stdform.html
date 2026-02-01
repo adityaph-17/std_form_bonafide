@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="css/stdform.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <h1>GOVERNMENT POLYTECHNIC JINTUR</h1>
+        <h3>STUDENT REGISTRATION FORM</h3>
+
+        <form action="stdformdb.php" method="post">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Full name" autocomplete="off" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" max="2100-12-31" min="1999-01-01" required>
+            </div>
+
+            <div class="form-group">
+                <label>Gender:</label>
+                <input type="radio" id="male" name="gender" value="male" required><label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female"><label for="female">Female</label>
+                <input type="radio" id="other" name="gender" value="other"><label for="other">Other</label>
+            </div>
+
+            <div class="form-group">
+                <label for="your_no">Contact No.:</label>
+                <input type="tel" id="your_no" name="your_no" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Email address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="address">Address:</label>
+                <textarea id="address" name="address" rows="4" placeholder="Full address" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="course">Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">--Select Course--</option>
+                    <option value="computer">Computer</option>
+                    <option value="mechanical">Mechanical</option>
+                    <option value="civil">Civil</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="admission_year">Admission Year:</label>
+                <input type="number" id="admission_year" name="admission_year" min="1999" max="2100" placeholder="YYYY" required>
+            </div>
+
+            <div class="form-group">
+                <label for="current_year">Current Year:</label>
+                <select id="current_year" name="current_year" required>
+                    <option value="">--Select Year--</option>
+                    <option value="first">First</option>
+                    <option value="second">Second</option>
+                    <option value="third">Third</option>
+                </select>
+            </div>
+
+            <div class="form-group submit-btn">
+                <input type="submit" name="stdform" value="SUBMIT">
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
