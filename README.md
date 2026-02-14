@@ -94,9 +94,3 @@ License
 
 This project is for educational purposes. You may modify and use it freely.
 ---
-
-If you want, I can also **give the `.gitignore` file content** to make sure `dompdf/` and other unnecessary files are **not pushed to GitHub**, ready to copy-paste.  
-
-Do you want me to provide that too?
-
-  
