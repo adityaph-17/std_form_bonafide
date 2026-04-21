@@ -1,42 +1,69 @@
-# Student Form & Bonafide Generator
+# 🎓 Student Form & Bonafide Generator
 
-## Requirements
+A web-based application developed using PHP and MySQL to manage student records and generate Bonafide certificates in PDF format.
 
-1. **PHP >= 7.4**  
-2. **MySQL / MariaDB**  
-3. **Dompdf library**  
-
-   This project requires the Dompdf library for generating PDF certificates.  
-
-   ### Installation of Dompdf:
-   - Download the latest version from GitHub: [https://github.com/dompdf/dompdf](https://github.com/dompdf/dompdf)
-   - Extract the `dompdf` folder into your project root directory:
-
-     ```
-     std_form_bonafide/
-     ├── dompdf/
-     ├── stdform.html
-     ├── stdformdb.php
-     ├── bonafide.html
-     ├── bonafide.php
-     ├── index.html
-     ├── dashboard.php
-     ├── loginpage.php
-     ├── css/
-     └── ...
-     ```
-
-   - Ensure the `require_once 'dompdf/autoload.inc.php';` path in your PHP files points correctly to this folder.
-
-4. Start your XAMPP / PHP server and open `index.html` to use the project.
+The system simplifies student data handling and automates certificate generation using the Dompdf library.
 
 ---
 
-## Database Setup
+## 📱 About The Project
 
-1. Create a database named `std_form_bonafide`.  
-2. Run the following SQL query to create the `stdform` table:
+The **Student Form & Bonafide Generator** is designed to provide a simple and efficient way for administrators to:
 
+- Collect and manage student information  
+- Store records securely in a database  
+- Generate Bonafide certificates instantly in PDF format  
+
+This project reduces manual work and improves accuracy in document generation.
+
+---
+
+## 🎯 Objectives
+
+- To digitize student data management  
+- To automate Bonafide certificate generation  
+- To reduce paperwork and time consumption  
+- To provide an easy-to-use admin interface  
+
+---
+
+## ✨ Features
+
+### 🔹 Admin Module
+- Secure Admin Login  
+- Dashboard for navigation  
+- Access to all functionalities  
+
+### 🔹 Student Form
+- Enter student details  
+- Store data in database  
+- Generate unique enrollment number  
+
+### 🔹 Bonafide Generator
+- Input enrollment number  
+- Generate Bonafide certificate in PDF format  
+- Download or print certificate  
+
+---
+
+## 🛠 Technologies Used
+
+- **Frontend:** HTML, CSS  
+- **Backend:** PHP  
+- **Database:** MySQL  
+- **Library:** Dompdf (for PDF generation)  
+- **Server:** XAMPP  
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository
+   git clone https://github.com/adityaph-17/std_form_bonafide.git
+2. Move the project folder to `htdocs` (XAMPP)  
+3. Start Apache & MySQL  
+4. Create a database named: std_form_bonafide
+5. Create table using SQL:
 ```sql
 CREATE TABLE stdform (
     srno INT AUTO_INCREMENT PRIMARY KEY,
@@ -50,47 +77,66 @@ CREATE TABLE stdform (
     admissionyear YEAR NOT NULL,
     currentyear VARCHAR(10) NOT NULL
 );
+6. Download Dompdf from:
+    https://github.com/dompdf/dompdf
+7. Extract into project folder and ensure:
+	require_once 'dompdf/autoload.inc.php';
+8. Run in browser:
+	http://localhost/std_form_bonafide
 
-Project Structure
-std_form_bonafide/
-│
-├─ css/                # CSS files for styling pages
-│  ├─ style.css
-│  ├─ stdform.css
-│  ├─ dashboard.css
-│  └─ bonafide.css
-├─ dompdf/             # Required for PDF generation (not included in repo)
-├─ Logo.jpg            # Logo used in Bonafide certificate
-├─ index.html          # Admin login page
-├─ dashboard.php       # Admin dashboard
-├─ loginpage.php       # Admin login processing
-├─ stdform.html        # Student registration form
-├─ stdformdb.php       # Handles student registration insertion
-├─ bonafide.html       # Bonafide generation form
-├─ bonafide.php        # Handles Bonafide PDF generation
-└─ README.md           # Project instructions
-
-Usage
-	1.	Start your XAMPP / LAMP / MAMP server.
-	2.	Open the project in your browser: http://localhost/std_form_bonafide/index.html
-	3.	Admin Login
-	•	Enter your credentials (as defined in loginpage.php).
-	4.	Admin Dashboard
-	•	Click STD Form to access the Student Registration Form.
-	•	Click Bonafide to generate a Bonafide Certificate.
-	5.	Student Registration Form
-	•	Fill in student details and submit.
-	•	You will get a Student Enrollment Number.
-	6.	Bonafide Certificate
-	•	Enter the Enrollment Number to generate the PDF certificate.
-
-  Notes
-	•	Keep the dompdf/ folder downloaded separately to reduce repository size.
-	•	Logo.jpg should exist in the root directory for certificates.
-	•	CSS files are simple and minimal, stored in the css/ folder.
-
-⸻
-License
-
-This project is for educational purposes. You may modify and use it freely.
 ---
+
+## 🚀 Usage
+
+1. Open the application in browser
+2. Login as Admin
+3. Fill Student Registration Form
+4. Submit and get Enrollment Number
+5. Use Enrollment Number to generate Bonafide Certificate
+6. Download the generated PDF
+
+---
+
+## 🧪 Testing
+
+* Login functionality tested
+* Database insertion verified
+* PDF generation tested
+* Form validation checked
+
+---
+
+## ⚠️ Limitations
+
+* Requires local server (XAMPP)
+* Basic UI design
+* No student login system
+
+---
+
+## 🔮 Future Enhancements
+
+* Improved UI/UX design
+* Student login and dashboard
+* Email-based certificate delivery
+* Record management system
+
+---
+
+## 👨‍💻 Developer
+
+Developed by Aditya Halne | Web Development
+
+---
+
+## 🔒 License
+
+This project is developed for educational purposes only.
+
+---
+
+⭐ If you like this project, consider giving it a star!
+
+---
+
+## 🙏 THANK YOU
